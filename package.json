@@ -1,0 +1,33 @@
+{
+  "name": "buglens-ai",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "BugLens AI - AI-powered debugging and testing assistant for developers",
+  "scripts": {
+    "dev": "concurrently -k -n server,client -c blue,magenta \"node server/index.mjs\" \"vite\"",
+    "dev:client": "vite",
+    "dev:server": "node server/index.mjs",
+    "start": "node server/index.mjs",
+    "build": "tsc -b && vite build",
+    "preview": "vite preview",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "lucide-react": "^0.468.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.0.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "@vitejs/plugin-react": "^4.3.4",
+    "concurrently": "^10.1.0",
+    "tailwindcss": "^4.0.0",
+    "typescript": "^5.7.2",
+    "vitest": "^3.0.5"
+  }
+}
